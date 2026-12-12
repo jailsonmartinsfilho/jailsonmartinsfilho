@@ -1,4 +1,4 @@
-<p align="left">Sou um estudante de Desenvolvimento de Sistemas com um grande interesse na criação de aplicativos, especialmente Web Aplicações e Aplicativos Mobile. 
+<p align="left">Sou estudante em Análise e Desenvolvimento de Sistemas pela Fatec, com um grande interesse na criação de aplicativos, especialmente Web Aplicações e Aplicativos Mobile. 
 Estou empenhado em me manter atualizado com as últimas tecnologias do mercado para desenvolver ferramentas otimizadas. 
 Meu estudo em desenvolvimento vem me ensinando a importância de uma atenção meticulosa aos detalhes, e como estudante abordo cada projeto com a maior dedicação. 
 </p>
